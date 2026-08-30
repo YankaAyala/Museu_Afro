@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memória Afro-Brasileira</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <style>
+        .carousel-item img {
+            height: 400px;
+            object-fit: cover;
+        }
+        .bg-afro {
+            background-color: #2d1b3d;
+        }
+        .text-gold {
+            color: #d4a017;
+        }
+        footer a {
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-palette-fill text-warning me-2"></i> AfroMemória
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historia">História</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cultura">Cultura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#acervo">Acervo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+                <form class="d-flex" role="search" id="formBusca">
+                    <input class="form-control me-2" type="search" placeholder="Pesquisar..." aria-label="Search" id="campoBusca" />
+                    <button class="btn btn-outline-warning" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carrosselPrincipal" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carrosselPrincipal" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carrosselPrincipal" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carrosselPrincipal" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="C:\Users\AYALA\Ativi1\assets\img\capoeira.jpg" class="d-block w-100" alt="Patrimônio Afro-Brasileiro" />
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Preservação da Memória</h5>
+                    <p>Resgatando a história e a cultura afro-brasileira para as futuras gerações.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="C:\Users\AYALA\Ativi1\assets\img\garotos.jpg" class="d-block w-100" alt="Arte e Identidade" />
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Arte e Identidade</h5>
+                    <p>A riqueza das expressões artísticas e culturais afro-brasileiras.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="C:\Users\AYALA\Ativi1\assets\img\senhoras.jpg" class="d-block w-100" alt="Resistência e Educação" />
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Resistência e Educação</h5>
+                    <p>A Lei 10.639/2003 e a luta por uma educação antirracista.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrosselPrincipal" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carrosselPrincipal" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+
+  
+    <main class="container my-5">
+
+        <section id="historia" class="row g-5 align-items-center mb-5">
+            <div class="col-lg-6">
+                <h2 class="display-5 fw-bold text-gold">Lei 10.639/2003</h2>
+                <p class="lead">
+                    A <strong>Lei Federal nº 10.639/2003</strong> tornou obrigatório o ensino da
+                    <strong>História e Cultura Afro-Brasileira</strong> nos estabelecimentos de ensino
+                    fundamental e médio, oficiais e particulares.
+                </p>
+                <p>
+                    Este marco legal representa um importante passo para o reconhecimento da contribuição
+                    africana na formação da sociedade brasileira, promovendo a valorização da identidade
+                    negra e o combate ao racismo estrutural.
+                </p>
+                <a href="https://www.planalto.gov.br/ccivil_03/leis/2003/l10.639.htm" target="_blank" class="btn btn-warning btn-lg">Saiba mais</a>
+            </div>
+            <div class="col-lg-6">
+                <img src="C:\Users\AYALA\Ativi1\assets\img\lei.jpg" class="img-fluid rounded shadow" alt="Lei 10.639/2003" />
+            </div>
+        </section>
+        <section id="cultura" class="mb-5">
+            <h2 class="text-center display-5 fw-bold mb-4 text-gold">Expressões Culturais</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="C:\Users\AYALA\Ativi1\assets\img\capoeira.jpg" class="card-img-top" alt="Capoeira" />
+                        <div class="card-body">
+                            <h5 class="card-title">Capoeira</h5>
+                            <p class="card-text">Arte marcial, dança e música de origem afro-brasileira, símbolo de resistência e liberdade.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                            <a href="https://brasilescola.uol.com.br/educacao-fisica/capoeira.htm" target="_blank" class="btn btn-outline-warning">Explorar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="C:\Users\AYALA\Ativi1\assets\img\sambaderoda.jpg" class="card-img-top" alt="Samba de Roda" />
+                        <div class="card-body">
+                            <h5 class="card-title">Samba de Roda</h5>
+                            <p class="card-text">Patrimônio cultural imaterial, o samba de roda é uma expressão musical e dançante do Recôncavo Baiano.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                            <a href="https://brasilescola.uol.com.br/cultura/samba-de-roda.htm" target="_blank" class="btn btn-outline-warning">Explorar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="C:\Users\AYALA\Ativi1\assets\img\literatura.jpg" class="card-img-top" alt="Literatura Afro" />
+                        <div class="card-body">
+                            <h5 class="card-title">Literatura Afro-Brasileira</h5>
+                            <p class="card-text">Escritores e escritoras que resgatam a ancestralidade, a identidade e a resistência negra.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                            <a href="https://brasilescola.uol.com.br/literatura/literatura-negra.htm" target="_blank" class="btn btn-outline-warning">Explorar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="acervo" class="container-fluid bg-dark text-white py-5 px-4 rounded-4 mb-5">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <h2 class="display-5 fw-bold text-gold">Acervo Digital</h2>
+                    <p class="lead">
+                        O <strong>Museu Afro-Digital da Memória Africana e Afro-Brasileira</strong>,
+                        vinculado à UFBA, disponibiliza cópias digitais de documentos, depoimentos,
+                        fotografias históricas e promove o reconhecimento e preservação do patrimônio
+                        cultural africano e afro-brasileiro.
+                    </p>
+                    <p>
+                        O projeto, que teve início efetivo em 2010 no Centro de Estudos Afro-Oriental
+                        da UFBA, faz parte de uma rede nacional de museus afrodigitais.
+                    </p>
+                    <a href="https://museuafrodigitalufba.org/" target="_blank" class="btn btn-warning btn-lg">
+                        <i class="bi bi-box-arrow-up-right me-2"></i>Visitar Museu
+                    </a>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="row g-4">
+            <div class="col-md-6">
+                <h2 class="display-5 fw-bold text-gold">Fale Conosco</h2>
+                <p>Contribua com o projeto enviando sugestões, documentos ou depoimentos.</p>
+                <form>
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome completo</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Seu nome" />
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" placeholder="seu@email.com" />
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="mensagem" rows="4" placeholder="Sua mensagem..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-warning">Enviar</button>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <div class="bg-light p-4 rounded-4 h-100 d-flex flex-column justify-content-center">
+                    <h4 class="text-gold"><i class="bi bi-geo-alt-fill me-2"></i> Museu Afro-Digital</h4>
+                    <p class="mb-1"><strong>Endereço:</strong> Pós-Afro CEAO/UFBA, Largo Dois de Julho, 42 - Salvador/BA</p>
+                    <p class="mb-1"><strong>Telefone:</strong> (71) 3283-5509</p>
+                    <p><strong>E-mail:</strong> afrodigital@ufba.br</p>
+                    <hr />
+                    <p class="text-muted small">
+                        O Museu Afro-Digital busca repensar o tema das relações raciais através de uma
+                        plataforma 100% digital e acessível.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">
+                &copy; 2026 <strong>AfroMemória</strong> - Preservação e divulgação da memória afro-brasileira.
+            </p>
+            <p class="small text-muted">
+                Projeto desenvolvido para o Módulo 3 - Bootstrap | Baseado no Museu Afro-Digital da UFBA e na Lei 10.639/2003.
+            </p>
+            <div class="mt-2">
+                <a href="https://www.instagram.com/afrocebrap/" target="_blank" class="text-white-50 me-3"><i class="bi bi-instagram"></i></a>
+                <a href="https://youtu.be/qDCB5cntTrc" target="_blank" class="text-white-50 me-3"><i class="bi bi-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('formBusca');
+    const input = document.getElementById('campoBusca');
+
+  
+    function pesquisarNaPagina(termo) {
+       
+        removerDestaques();
+
+        if (!termo || termo.trim() === '') {
+            return; 
+        }
+
+        const termoLower = termo.toLowerCase().trim();
+
+        const elementos = document.body.querySelectorAll('*:not(script):not(style):not(input):not(button):not(form)');
+        let primeiroEncontrado = null;
+
+        elementos.forEach(el => {
+            const textNodes = [];
+            const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+            let node;
+            while (node = walker.nextNode()) {
+                if (node.textContent.trim() !== '') {
+                    textNodes.push(node);
+                }
+            }
+
+            textNodes.forEach(textNode => {
+                const textoOriginal = textNode.textContent;
+                const textoLower = textoOriginal.toLowerCase();
+
+                if (textoLower.includes(termoLower)) {
+                    const index = textoLower.indexOf(termoLower);
+                    if (index !== -1) {
+                        const antes = textoOriginal.substring(0, index);
+                        const termoEncontrado = textoOriginal.substring(index, index + termo.length);
+                        const depois = textoOriginal.substring(index + termo.length);
+
+                        const span = document.createElement('span');
+                        span.innerHTML = antes + `<mark class="destaque-busca">${termoEncontrado}</mark>` + depois;
+
+                        textNode.parentNode.replaceChild(span, textNode);
+
+                        if (!primeiroEncontrado) {
+                            primeiroEncontrado = span.querySelector('mark');
+                        }
+                    }
+                }
+            });
+        });
+
+    
+        if (primeiroEncontrado) {
+            primeiroEncontrado.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            primeiroEncontrado.style.backgroundColor = 'yellow';
+            setTimeout(() => {
+                primeiroEncontrado.style.backgroundColor = ''; 
+            }, 2000);
+        } else {
+            alert('Nenhum resultado encontrado para "' + termo + '"');
+        }
+    }
+
+    function removerDestaques() {
+        const marks = document.querySelectorAll('mark.destaque-busca');
+        marks.forEach(mark => {
+            const parent = mark.parentNode;
+            const texto = mark.textContent;
+            const textNode = document.createTextNode(texto);
+            parent.replaceChild(textNode, mark);
+        });
+    }
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        const termo = input.value;
+        pesquisarNaPagina(termo);
+    });
+
+    input.addEventListener('keypress', function(event) {
+        if (event.key === 'Enter') {
+            event.preventDefault();
+            form.dispatchEvent(new Event('submit'));
+        }
+    });
+});
+</script>
+</body>
+</html>
